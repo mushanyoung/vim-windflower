@@ -6,21 +6,36 @@ if !has('nvim')
   set t_Co=256
 endif
 
+function! s:CheckAttr(group, attr, gui, cterm) abort
+  let id = synIDtrans(hlID(a:group))
+  let label = a:group . ' ' . a:attr
+  call assert_equal(a:cterm, synIDattr(id, a:attr, 'cterm'), label . ' (cterm)')
+  if has('termguicolors') || has('gui_running')
+    call assert_equal(a:gui, synIDattr(id, a:attr, 'gui'), label . ' (gui)')
+  endif
+endfunction
+
 function! s:CheckTheme() abort
   call assert_equal('windflower', g:colors_name)
   call assert_equal('dark', &background)
-  call assert_equal('254', synIDattr(hlID('Normal'), 'fg', 'cterm'))
-  call assert_equal('234', synIDattr(hlID('Normal'), 'bg', 'cterm'))
-  call assert_equal('107', synIDattr(hlID('String'), 'fg', 'cterm'))
-  call assert_equal('1', synIDattr(hlID('DiffDelete'), 'underline', 'cterm'))
+  call s:CheckAttr('Normal', 'fg', '#e4e4e4', '254')
+  call s:CheckAttr('Normal', 'bg', '#1c1c1c', '234')
+  call s:CheckAttr('String', 'fg', '#87af5f', '107')
+
+  call s:CheckAttr('diffAdded', 'bg', '#233524', '22')
+  call s:CheckAttr('diffRemoved', 'fg', '#ffafaf', '217')
+  call s:CheckAttr('diffNewFile', 'bg', '#303030', '236')
+  call s:CheckAttr('DiffChange', 'bg', '#233448', '17')
+  call s:CheckAttr('DiffDelete', 'underline', '', '')
+  call s:CheckAttr('DiffText', 'bold', '1', '1')
+  call s:CheckAttr('StatusLineNC', 'fg', '#9e9e9e', '247')
+
   if has('nvim-0.7')
     call assert_equal(hlID('VertSplit'), synIDtrans(hlID('WinSeparator')))
   endif
-  if has('termguicolors') || has('gui_running')
-    call assert_equal('#e4e4e4', synIDattr(hlID('Normal'), 'fg', 'gui'))
-    call assert_equal('#1c1c1c', synIDattr(hlID('Normal'), 'bg', 'gui'))
-    call assert_equal('#87af5f', synIDattr(hlID('String'), 'fg', 'gui'))
-    call assert_equal('1', synIDattr(hlID('DiffDelete'), 'underline', 'gui'))
+  if has('nvim-0.8')
+    call s:CheckAttr('@diff.plus.diff', 'fg', '#afd787', '150')
+    call s:CheckAttr('@diff.minus.diff', 'bg', '#412626', '52')
   endif
 endfunction
 

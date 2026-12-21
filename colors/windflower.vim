@@ -47,7 +47,7 @@ hi User4                     guifg=#870000 guibg=#626262 ctermfg=88 ctermbg=241
 hi User5                     guifg=#e4e4e4 guibg=#626262 ctermfg=254 ctermbg=241
 hi User6                     guifg=#e4e4e4 guibg=#626262 ctermfg=254 ctermbg=241
 hi StatusLine                guifg=#e4e4e4 guibg=#626262 ctermfg=254 ctermbg=241
-hi StatusLineNC              guifg=#585858 guibg=#303030 ctermfg=240 ctermbg=236
+hi StatusLineNC              guifg=#9e9e9e guibg=#303030 ctermfg=247 ctermbg=236 cterm=none gui=none
 
 " Syntax
 hi Comment                   guifg=#af875f ctermfg=137
@@ -80,15 +80,25 @@ hi Delimiter                 guifg=#9e9e9e ctermfg=247
 hi Title                     guifg=#d78700 ctermfg=172
 
 " Diffs
-hi DiffAdd                   guifg=#008000 guibg=#005f00 ctermfg=2 ctermbg=22
-hi DiffDelete                guifg=#800000 guibg=#5f0000 ctermfg=1 ctermbg=52 cterm=underline gui=underline
-hi DiffChange                guifg=#000080 guibg=#00005f ctermfg=4 ctermbg=17
-hi DiffText                  guifg=#ffffff guibg=#ff0000 ctermfg=15 ctermbg=9 cterm=underline gui=underline
+hi DiffAdd                   guifg=#afd787 guibg=#233524 ctermfg=150 ctermbg=22
+hi DiffDelete                guifg=#ffafaf guibg=#412626 ctermfg=217 ctermbg=52 cterm=none gui=none
+hi DiffChange                guifg=#afd7ff guibg=#233448 ctermfg=153 ctermbg=17
+hi DiffText                  guifg=#ffd75f guibg=#54431f ctermfg=221 ctermbg=58 cterm=bold gui=bold
 
-hi diffAdded                 guifg=#008000 guibg=#005f00 ctermfg=2 ctermbg=22
-hi diffRemoved               guifg=#800000 guibg=#5f0000 ctermfg=1 ctermbg=52 cterm=underline gui=underline
-hi diffNewFile               guifg=#ffffff guibg=#ff0000 ctermfg=15 ctermbg=9 cterm=underline gui=underline
-hi diffFile                  guifg=#ffffff guibg=#ff0000 ctermfg=15 ctermbg=9 cterm=underline gui=underline
+" Use the same colors in patch files and diff windows.
+hi diffFile                  guifg=#87afd7 guibg=#303030 ctermfg=110 ctermbg=236 cterm=none gui=none
+hi! link diffOldFile diffFile
+hi! link diffNewFile diffFile
+hi! link diffAdded DiffAdd
+hi! link diffRemoved DiffDelete
+hi! link diffChanged DiffChange
+
+if has('nvim-0.8')
+  hi! link @string.special.path.diff diffFile
+  hi! link @diff.plus.diff DiffAdd
+  hi! link @diff.minus.diff DiffDelete
+  hi! link @diff.delta.diff DiffChange
+endif
 
 " Mail
 hi mailEmail                 guifg=#87af5f ctermfg=107 cterm=underline gui=underline
