@@ -35,6 +35,15 @@ function! s:CheckTheme() abort
   call s:CheckAttr('DiffText', 'bold', '1', '1')
   call s:CheckAttr('StatusLineNC', 'fg', '#9e9e9e', '247')
 
+  if has('nvim')
+    call s:CheckAttr('NormalFloat', 'bg', '#262626', '235')
+    call s:CheckAttr('FloatBorder', 'fg', '#a8a8a8', '248')
+    call s:CheckAttr('DiagnosticError', 'fg', '#ff8787', '210')
+    call s:CheckAttr('DiagnosticWarn', 'fg', '#ffd75f', '221')
+    call s:CheckAttr('DiagnosticInfo', 'fg', '#87afd7', '110')
+    call s:CheckAttr('DiagnosticHint', 'fg', '#87afaf', '109')
+    call s:CheckAttr('DiagnosticOk', 'fg', '#87af5f', '107')
+  endif
   if has('nvim-0.7')
     call assert_equal(hlID('VertSplit'), synIDtrans(hlID('WinSeparator')))
   endif

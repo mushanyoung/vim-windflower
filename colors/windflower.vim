@@ -39,6 +39,17 @@ hi PmenuSel                  guifg=#000000 guibg=#87af5f ctermfg=0 ctermbg=107
 hi PmenuSbar                 guifg=#ffffff guibg=#5f5f87 ctermfg=15 ctermbg=60
 hi PmenuThumb                guifg=#ffffff guibg=#a8a8a8 ctermfg=15 ctermbg=248
 
+" Neovim floating windows and diagnostics
+if has('nvim')
+  hi NormalFloat             guifg=#e4e4e4 guibg=#262626 ctermfg=254 ctermbg=235
+  hi FloatBorder             guifg=#a8a8a8 guibg=#262626 ctermfg=248 ctermbg=235
+  hi DiagnosticError         guifg=#ff8787 ctermfg=210
+  hi DiagnosticWarn          guifg=#ffd75f ctermfg=221
+  hi DiagnosticInfo          guifg=#87afd7 ctermfg=110
+  hi DiagnosticHint          guifg=#87afaf ctermfg=109
+  hi DiagnosticOk            guifg=#87af5f ctermfg=107
+endif
+
 " Status line
 hi User1                     guifg=#eeeeee guibg=#626262 ctermfg=255 ctermbg=241
 hi User2                     guifg=#ffaf00 guibg=#626262 ctermfg=214 ctermbg=241
