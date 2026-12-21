@@ -13,6 +13,9 @@ function! s:CheckTheme() abort
   call assert_equal('234', synIDattr(hlID('Normal'), 'bg', 'cterm'))
   call assert_equal('107', synIDattr(hlID('String'), 'fg', 'cterm'))
   call assert_equal('1', synIDattr(hlID('DiffDelete'), 'underline', 'cterm'))
+  if has('nvim-0.7')
+    call assert_equal(hlID('VertSplit'), synIDtrans(hlID('WinSeparator')))
+  endif
   if has('termguicolors') || has('gui_running')
     call assert_equal('#e4e4e4', synIDattr(hlID('Normal'), 'fg', 'gui'))
     call assert_equal('#1c1c1c', synIDattr(hlID('Normal'), 'bg', 'gui'))

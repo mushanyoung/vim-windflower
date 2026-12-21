@@ -28,6 +28,11 @@ hi SpecialKey                guifg=#767676 ctermfg=243
 hi Special                   guifg=#00875f ctermfg=29
 hi Directory                 guifg=#008787 ctermfg=30
 
+" Neovim 0.7 renamed VertSplit and uses it for both split directions.
+if has('nvim-0.7')
+  hi! link WinSeparator VertSplit
+endif
+
 " Popup menu
 hi Pmenu                     guifg=#ffffff guibg=#444444 ctermfg=15 ctermbg=238
 hi PmenuSel                  guifg=#000000 guibg=#87af5f ctermfg=0 ctermbg=107
