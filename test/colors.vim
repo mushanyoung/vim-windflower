@@ -27,6 +27,12 @@ function! s:CheckTheme() abort
     call s:CheckAttr(group, 'fg', '#d78700', '172')
   endfor
 
+  call s:CheckAttr('Search', 'fg', '#ffffff', '15')
+  call s:CheckAttr('CurSearch', 'fg', '#1c1c1c', '234')
+  call s:CheckAttr('IncSearch', 'bg', '#ffd75f', '221')
+  call s:CheckAttr('Exception', 'fg', '#ff8787', '210')
+  call s:CheckAttr('WarningMsg', 'fg', '#ffaf5f', '215')
+
   call s:CheckAttr('diffAdded', 'bg', '#233524', '22')
   call s:CheckAttr('diffRemoved', 'fg', '#ffafaf', '217')
   call s:CheckAttr('diffNewFile', 'bg', '#303030', '236')

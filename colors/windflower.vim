@@ -11,7 +11,9 @@ let g:colors_name = 'windflower'
 
 " General
 hi Normal                    guifg=#e4e4e4 guibg=#1c1c1c ctermfg=254 ctermbg=234
-hi Search                    guifg=#000000 guibg=#5f5f87 ctermfg=0 ctermbg=60
+hi Search                    guifg=#ffffff guibg=#5f5f87 ctermfg=15 ctermbg=60
+hi CurSearch                 guifg=#1c1c1c guibg=#ffd75f ctermfg=234 ctermbg=221 cterm=none gui=none
+hi! link IncSearch CurSearch
 hi Visual                    guibg=#5f5f87 ctermbg=60
 hi LineNr                    guifg=#878787 ctermfg=102
 hi Cursor                    guifg=#000000 guibg=#ffffff ctermfg=0 ctermbg=15
@@ -64,8 +66,8 @@ hi StatusLineNC              guifg=#9e9e9e guibg=#303030 ctermfg=247 ctermbg=236
 hi Comment                   guifg=#af875f ctermfg=137
 hi Todo                      guifg=#d75f00 guibg=#303030 ctermfg=166 ctermbg=236
 hi Error                     guifg=#ffd700 guibg=#870000 ctermfg=220 ctermbg=88
-hi Exception                 guifg=#870000 ctermfg=88
-hi WarningMsg                guifg=#800000 ctermfg=1
+hi Exception                 guifg=#ff8787 ctermfg=210
+hi WarningMsg                guifg=#ffaf5f ctermfg=215
 
 hi Statement                 guifg=#d78700 ctermfg=172
 hi Keyword                   guifg=#d78700 ctermfg=172
