@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="392" height="136" viewBox="0 0 392 136" role="img" aria-labelledby="title">
+  <title id="title">Windflower base colors with RGB hex values and 256-color indices</title>
+  <rect width="392" height="136" rx="6" fill="#1c1c1c"/>
+  <g font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="14" fill="#e4e4e4">
+    <g transform="translate(16 16)">
+      <rect width="44" height="44" rx="4" fill="#1c1c1c" stroke="#626262"/>
+      <text x="56" y="17" font-weight="bold">Background</text>
+      <text x="56" y="38" fill="#c6c6c6">#1c1c1c · 234</text>
+    </g>
+    <g transform="translate(206 16)">
+      <rect width="44" height="44" rx="4" fill="#e4e4e4"/>
+      <text x="56" y="17" font-weight="bold">Foreground</text>
+      <text x="56" y="38" fill="#c6c6c6">#e4e4e4 · 254</text>
+    </g>
+    <g transform="translate(16 76)">
+      <rect width="44" height="44" rx="4" fill="#af875f"/>
+      <text x="56" y="17" font-weight="bold">Comment</text>
+      <text x="56" y="38" fill="#c6c6c6">#af875f · 137</text>
+    </g>
+    <g transform="translate(206 76)">
+      <rect width="44" height="44" rx="4" fill="#af5f00"/>
+      <text x="56" y="17" font-weight="bold">Keyword</text>
+      <text x="56" y="38" fill="#c6c6c6">#af5f00 · 130</text>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="392" height="136" viewBox="0 0 392 136" role="img" aria-labelledby="title">
+  <title id="title">Windflower syntax colors with RGB hex values and 256-color indices</title>
+  <rect width="392" height="136" rx="6" fill="#1c1c1c"/>
+  <g font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="14" fill="#e4e4e4">
+    <g transform="translate(16 16)">
+      <rect width="44" height="44" rx="4" fill="#d75f5f"/>
+      <text x="56" y="17" font-weight="bold">Type</text>
+      <text x="56" y="38" fill="#c6c6c6">#d75f5f · 167</text>
+    </g>
+    <g transform="translate(206 16)">
+      <rect width="44" height="44" rx="4" fill="#ffd75f"/>
+      <text x="56" y="17" font-weight="bold">Function</text>
+      <text x="56" y="38" fill="#c6c6c6">#ffd75f · 221</text>
+    </g>
+    <g transform="translate(16 76)">
+      <rect width="44" height="44" rx="4" fill="#87af5f"/>
+      <text x="56" y="17" font-weight="bold">String</text>
+      <text x="56" y="38" fill="#c6c6c6">#87af5f · 107</text>
+    </g>
+    <g transform="translate(206 76)">
+      <rect width="44" height="44" rx="4" fill="#87afd7"/>
+      <text x="56" y="17" font-weight="bold">Number</text>
+      <text x="56" y="38" fill="#c6c6c6">#87afd7 · 110</text>
+    </g>
+  </g>
+</svg>
