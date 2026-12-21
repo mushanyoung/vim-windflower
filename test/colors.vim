@@ -21,6 +21,11 @@ function! s:CheckTheme() abort
   call s:CheckAttr('Normal', 'fg', '#e4e4e4', '254')
   call s:CheckAttr('Normal', 'bg', '#1c1c1c', '234')
   call s:CheckAttr('String', 'fg', '#87af5f', '107')
+  call s:CheckAttr('LineNr', 'fg', '#878787', '102')
+  call s:CheckAttr('Special', 'fg', '#00af87', '36')
+  for group in ['Statement', 'Keyword', 'StorageClass', 'Constant', 'Structure']
+    call s:CheckAttr(group, 'fg', '#d78700', '172')
+  endfor
 
   call s:CheckAttr('diffAdded', 'bg', '#233524', '22')
   call s:CheckAttr('diffRemoved', 'fg', '#ffafaf', '217')

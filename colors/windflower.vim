@@ -13,7 +13,7 @@ let g:colors_name = 'windflower'
 hi Normal                    guifg=#e4e4e4 guibg=#1c1c1c ctermfg=254 ctermbg=234
 hi Search                    guifg=#000000 guibg=#5f5f87 ctermfg=0 ctermbg=60
 hi Visual                    guibg=#5f5f87 ctermbg=60
-hi LineNr                    guifg=#6c6c6c ctermfg=242
+hi LineNr                    guifg=#878787 ctermfg=102
 hi Cursor                    guifg=#000000 guibg=#ffffff ctermfg=0 ctermbg=15
 hi CursorLine                guibg=#262626 ctermbg=235 cterm=none gui=none
 hi CursorLineNr              guifg=#a8a8a8 ctermfg=248
@@ -25,7 +25,7 @@ hi CursorColumn              guibg=#262626 ctermbg=235
 hi Folded                    guifg=#ffffff guibg=#444444 ctermfg=15 ctermbg=238
 hi NonText                   guifg=#767676 ctermfg=243
 hi SpecialKey                guifg=#767676 ctermfg=243
-hi Special                   guifg=#00875f ctermfg=29
+hi Special                   guifg=#00af87 ctermfg=36
 hi Directory                 guifg=#008787 ctermfg=30
 
 " Neovim 0.7 renamed VertSplit and uses it for both split directions.
@@ -56,11 +56,11 @@ hi Error                     guifg=#ffd700 guibg=#870000 ctermfg=220 ctermbg=88
 hi Exception                 guifg=#870000 ctermfg=88
 hi WarningMsg                guifg=#800000 ctermfg=1
 
-hi Statement                 guifg=#af5f00 ctermfg=130
-hi Keyword                   guifg=#af5f00 ctermfg=130
-hi StorageClass              guifg=#af5f00 ctermfg=130
-hi Constant                  guifg=#af5f00 ctermfg=130
-hi Structure                 guifg=#af5f00 ctermfg=130
+hi Statement                 guifg=#d78700 ctermfg=172
+hi Keyword                   guifg=#d78700 ctermfg=172
+hi StorageClass              guifg=#d78700 ctermfg=172
+hi Constant                  guifg=#d78700 ctermfg=172
+hi Structure                 guifg=#d78700 ctermfg=172
 
 hi Type                      guifg=#d75f5f ctermfg=167
 hi Typedef                   guifg=#d75f5f ctermfg=167
