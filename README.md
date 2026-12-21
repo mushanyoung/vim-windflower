@@ -6,6 +6,16 @@ Supports true color and 256 colors. No dependencies.
 ![Lua in Neovim with Tree-sitter and true color](assets/neovim.png)
 
 <details>
+<summary>Diffs, diagnostics and search in Neovim</summary>
+
+<img src="assets/patch.png" width="392" alt="A Git patch with red deletions and green additions">
+<img src="assets/diagnostics.png" width="392" alt="Diagnostic signs and a floating window with sample messages">
+<img src="assets/diff.png" width="392" alt="A split diff with changed words in gold">
+<img src="assets/search.png" width="392" alt="Python exceptions, search matches and a warning">
+
+</details>
+
+<details>
 <summary>Ruby in Vim with 256 colors</summary>
 
 ![Ruby in Vim with 256 colors](assets/vim.png)
